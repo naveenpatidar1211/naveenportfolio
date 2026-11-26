@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <radialGradient id="g1" cx="0.15" cy="0.1" r="0.7"><stop offset="0" stop-color="#2DD4BF" stop-opacity="0.28"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/></radialGradient>
+    <radialGradient id="g2" cx="0.9" cy="0.95" r="0.7"><stop offset="0" stop-color="#8B5CF6" stop-opacity="0.32"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="rgba(255,255,255,0.08)"/></pattern>
+  </defs>
+  <rect width="1600" height="900" fill="#0B1020"/>
+  <rect width="1600" height="900" fill="url(#grid)"/>
+  <rect width="1600" height="900" fill="url(#g1)"/>
+  <rect width="1600" height="900" fill="url(#g2)"/>
+  <rect x="470" y="170" width="660" height="560" rx="22" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.16)" stroke-width="2" /><circle cx="530" cy="225" r="24" fill="#F59E0B" opacity="0.8"/><rect x="570" y="216" width="200" height="12" rx="6" fill="rgba(255,255,255,0.22)"/><rect x="510" y="290" width="380" height="80" rx="26" fill="rgba(255,255,255,0.1)"/><rect x="710" y="400" width="380" height="120" rx="26" fill="rgba(45,212,191,0.28)"/><rect x="510" y="550" width="330" height="70" rx="26" fill="rgba(255,255,255,0.1)"/><circle cx="260" cy="300" r="60" fill="rgba(11,16,32,0.9)" stroke="#2DD4BF" stroke-width="4"/><circle cx="260" cy="300" r="18" fill="#2DD4BF" opacity="1"/><circle cx="220" cy="520" r="60" fill="rgba(11,16,32,0.9)" stroke="#8B5CF6" stroke-width="4"/><circle cx="220" cy="520" r="18" fill="#8B5CF6" opacity="1"/><circle cx="1340" cy="300" r="60" fill="rgba(11,16,32,0.9)" stroke="#F59E0B" stroke-width="4"/><circle cx="1340" cy="300" r="18" fill="#F59E0B" opacity="1"/><circle cx="1380" cy="520" r="60" fill="rgba(11,16,32,0.9)" stroke="#2DD4BF" stroke-width="4"/><circle cx="1380" cy="520" r="18" fill="#2DD4BF" opacity="1"/><path d="M320 300 H470 M280 520 H470 M1130 300 H1280 M1130 520 H1320" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 10"/><circle cx="800" cy="800" r="0"/>
+</svg>
